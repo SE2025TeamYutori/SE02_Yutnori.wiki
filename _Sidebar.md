@@ -2,22 +2,22 @@
 
 ## [Model](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/Model)
 ### GameManager
-- [GameManager]()
-- [GameState]()
-- [YutNoriObserver]()
+- [GameManager](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/GameManager)
+- [GameState](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/GameState)
+- [YutNoriObserver](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/YutNoriObserver)
 
 ### Board
-- [Board]()
-- [RegularBoard]()
-- [BoardSpace]()
-- [BoardPath]()
+- [Board](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/Board)
+- [RegularBoard](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/RegularBoard)
+- [BoardSpace](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/BoardSpace)
+- [BoardPath](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/BoardPath)
 
 ### Piece
-- [Piece]()
-- [PiceState]()
+- [Piece](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/Piece)
+- [PiceState](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/PiceState)
 
 ### Yut
-- [Yut]()
+- [Yut](https://github.com/SE2025TeamYutori/SE02_Yutnori/wiki/Yut)
 
 ## View
 
