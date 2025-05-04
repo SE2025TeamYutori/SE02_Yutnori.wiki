@@ -3,7 +3,6 @@
 ## Properties
 
 - `int getOwner()`: 누구 말인지
-- `Board getBoard()`: 어느 판인지
 - `PieceState getState()`: 현재 상태
 - `BoardSpace getLocation()`: 현재 칸 위치
 - `BoardPath getPath()`: 현재 이동중인 경로
