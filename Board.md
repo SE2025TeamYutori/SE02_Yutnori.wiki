@@ -18,7 +18,7 @@ abstract class Board {
 
 ---
 
-사각형 판인 `SquareBoard` 참고용
+사각형 판인 `SquareBoard` 참고용 (여기에 추가적으로 `readySpace`랑 `goalSpace` 있음)
 
 게임판 인덱스 기준 (다른 도형에서도 같은 규칙 사용 예정)
 
