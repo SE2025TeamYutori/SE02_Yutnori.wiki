@@ -74,8 +74,8 @@ GameManager gm = new GameManager(int boardAngle, int playerCount, int pieceCount
 
 말 이동 관련
 
-- `List<BoardSpace> getPossibleLocationsOfNewPiece()`: 남은 윷 족보로, 대기 중인 말이 1회 이후 이동 가능한 위치들을 리스트로 리턴합니다. 대기중인 말이 없을경우 `null` 리턴
-- `List<BoardSpace> getPossibleLocations(Piece piece)`: 남은 윷 족보로, 해당 말이 1회 이후 이동 가능한 위치들을 리스트로 리턴합니다.
+- `List<BoardSpace> getPossibleLocationsOfNewPiece()`: 남은 윷 족보로, 대기 중인 말이 1회 이후 이동 가능한 위치들을 리스트로 리턴합니다. 리스트의 각 index는 `Yut`의 ordinal 입니다. 해당 ordinal의 족보의 이동 가능 횟수가 없는 경우, `null`값이 담깁니다. 대기중인 말이 없을경우 `null` 리턴
+- `List<BoardSpace> getPossibleLocations(Piece piece)`: 남은 윷 족보로, 해당 말이 1회 이후 이동 가능한 위치들을 리스트로 리턴합니다. 리스트의 각 index는 `Yut`의 ordinal 입니다. 해당 ordinal의 족보의 이동 가능 횟수가 없는 경우, `null`값이 담깁니다.
     - ex) [도 윷x2] 이렇게 저장되어있으면, 한칸 앞, 네칸 앞 이렇게 리턴
     - 해당 말이 현재 차례의 말이 아니면 `IllegalArgumentException`
     게임 상태가 `PLAYING`이 아니거나 해당 족보의 횟수가 없으면 `IllegalStateException`
